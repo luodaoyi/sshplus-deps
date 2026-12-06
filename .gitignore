@@ -1,0 +1,16 @@
+build/
+build-*/
+artefacts/
+qt/
+deps/
+*.tgz
+*.zip
+*.tar
+*.lib
+*.a
+*.obj
+*.o
+.serena/
+.vscode/
+.DS_Store
+Thumbs.db
